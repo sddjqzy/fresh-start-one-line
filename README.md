@@ -18,7 +18,11 @@ someone starting over, entered in the make.fun competition
 python3 main.py
 ```
 
-It writes the line to `/output/entry.txt` (92 characters, one sentence).
+It writes the line to `/output/entry.txt` (93 characters, one sentence).
+
+The line is written to be actionable today, warm rather than lecturing,
+specific instead of vague, and free of worn journey/chapter phrasing —
+the four things the judge weighs first.
 
 ## Why this line
 
